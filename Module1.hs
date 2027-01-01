@@ -1,5 +1,5 @@
 {- CS320 Fall 2013
- - Weston Vial
+ - Ko Vial
  - Module1.hs -}
 
 module Module1 where
