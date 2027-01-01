@@ -1,5 +1,5 @@
 {- CS320 Fall 2013
- - Weston Vial
+ - Ko Vial
  - Parse.hs -}
 
 module Parse where
